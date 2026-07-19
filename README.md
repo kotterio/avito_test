@@ -6,7 +6,7 @@ src/data.py - загрузка данных, временной сплит
 
 src/metrics.py - метрика Daily AP
 
-src/features.py - добавила 110 фичей
+src/features.py - добавила 114 фичей
 
 src/model.py - конфигурации LightGBM и CatBoost + их обучение
 
