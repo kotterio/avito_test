@@ -1,12 +1,21 @@
 Описание репозитория:
+
 submission.csv - финальный ответ
+
 src/data.py - загрузка данных, временной сплит
+
 src/metrics.py - метрика Daily AP
+
 src/features.py - добавила 110 фичей
+
 src/model.py - конфигурации LightGBM и CatBoost + их обучение
+
 scripts/make_submission.py - полная модель - ответ в submission.csv
+
 scripts/evaluate.py - проверка на валидации
+
 scripts/colab_tabicl.py - предсказания tabicl (все сделала в colab) - результаты в папке precomputed
+
 precomputed/ - предсказания TabICL
 
 Open-source: TabICL (Inria, Apache-2.0), LightGBM (MIT), CatBoost (Apache-2.0).
